@@ -27,3 +27,23 @@
 7. Save web-01 lines to a new file
    grep "web-01" server.log > web01.log
    -> > sends output into a file (overwrites; >> appends)
+
+8. Print only the level column
+   awk '{print $3}'
+   -> $3 prints the 3rd column in the table   
+
+9. Count lines per level
+   awk '{print $3}' server.log | sort | uniq -c
+   awk picks the level column, sort groups the same words together, and uniq -c counts each group.
+
+10. Count lines per server
+   awk '{print $4}' server.log | sort | uniq -c
+   only the column number changed, from $3 to $4
+
+11. Lines that are not INFO
+   grep -v "INFO" server.log
+   5 lines (2 WARNING and 3 ERROR). -v inverts the match.
+
+12. Time and server of ERROR lines
+   grep "ERROR" server.log | awk '{print $2, $4}'
+   output column 2,3 containing ERROR level
