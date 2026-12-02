@@ -1,0 +1,4 @@
+2026-12-01 08:00:01 INFO web-01 Service started
+2026-12-01 08:05:12 INFO web-01 Request GET /home 200
+2026-12-01 08:10:33 ERROR web-01 Database connection failed
+2026-12-01 08:20:41 INFO web-01 Request POST /order 201
