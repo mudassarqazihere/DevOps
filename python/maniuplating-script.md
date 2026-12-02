@@ -4,10 +4,10 @@ The datetime module supplies classes for manipulating dates and times, and conta
 Can you find the error in the code? Is it in the next_date function or the add_year function? How can you determine if the add_year function returns what it's supposed to? Add debug lines as necessary to find the problems, then fix the code to work as indicated above. 
 
 # The Actual Problem
-  # Convert the datetime object to string, 
-  # in the format of "yyyy-mm-dd"
-  # next_date_string = next_date_obj.strftime("yy-mm-dd")
+Convert the datetime object to string, 
+in the format of "yyyy-mm-dd"
+next_date_string = next_date_obj.strftime("yy-mm-dd")
 
 # Solution to the Problem
-  next_date_string = next_date_obj.strftime("%Y-%m-%d")
-  return next_date_string
+next_date_string = next_date_obj.strftime("%Y-%m-%d")
+return next_date_string
