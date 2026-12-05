@@ -47,3 +47,8 @@
 12. Time and server of ERROR lines
    grep "ERROR" server.log | awk '{print $2, $4}'
    output column 2,3 containing ERROR level
+
+13. Created a parent folder with two folders in into
+   mkdir -p logs/{archive,reports}
+
+14. 

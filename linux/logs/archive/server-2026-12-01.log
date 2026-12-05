@@ -1,0 +1,10 @@
+2026-12-01 08:00:01 INFO web-01 Service started
+2026-12-01 08:05:12 INFO web-01 Request GET /home 200
+2026-12-01 08:07:45 WARNING web-02 High memory usage 85%
+2026-12-01 08:10:33 ERROR web-01 Database connection failed
+2026-12-01 08:11:02 INFO web-03 Request GET /login 200
+2026-12-01 08:15:20 ERROR web-02 Timeout while calling payment API
+2026-12-01 08:20:41 INFO web-01 Request POST /order 201
+2026-12-01 08:22:09 WARNING web-03 Disk usage 90%
+2026-12-01 08:30:55 ERROR web-03 Out of memory
+2026-12-01 08:31:10 INFO web-02 Service restarted
