@@ -48,7 +48,20 @@
    grep "ERROR" server.log | awk '{print $2, $4}'
    output column 2,3 containing ERROR level
 
-13. Created a parent folder with two folders in into
+13. Created a parent folder with two folders in it
    mkdir -p logs/{archive,reports}
 
-14. 
+14. Copy server.log into logs/archive under a new name: server-2026-12-01.log
+   cp takes a source and destination and the destination can include a new file name.
+   cp server.log logs/archive/server-2026-12-01.log
+
+15. Move web01.log and errors.log into logs/reports
+   mv can take more than one source file before the destination.
+   mv web01.log errors.log logs/reports/
+
+16. Count how many files are in logs/archive and logs/reports combined
+   find has -type f, means "files only" and skips folders. Pipe the result into wc -l to count the lines.
+   find logs -type f | wc -l
+
+17. List every .log file inside ~/DevOps
+   find ~/DevOps -name "*.log"
