@@ -2,12 +2,12 @@
 
 # AND operator
 
-read -p "What's your age? " age
-read -p "What's your nationality? " country
+read -rp "What's your age? " age
+read -rp "What's your nationality? " country
 
-if [[ $age -ge 18 ]] && [[ $country == "Pakistan" ]]
+if [[ $age -ge 18 ]] && [[ ${country,,} == "pakistan" ]]
 then
-	echo "You are elegible for vote"
+	echo "You are eligible for vote"
 else
 	echo "You are not eligible for vote"
 fi
