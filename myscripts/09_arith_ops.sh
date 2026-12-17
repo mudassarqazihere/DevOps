@@ -4,11 +4,11 @@
 a=8
 b=2
 
-let mul=$a*$b
+(( mul = a * b ))
 echo "Multiplication is: $mul"
 
-let sum=$a+$b
+(( sum =  a+ b ))
 echo "Sum is: $sum"
 
 # Using double brackets
-echo "Substraction is: $(($a-$b))"
+echo "Subtraction is: $((a-b))"

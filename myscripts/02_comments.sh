@@ -4,7 +4,7 @@ echo "Checking Comments"
 
 # This is a single line comment.
 
-<<comment
+: <<'comment'
 this 
 is 
 a 

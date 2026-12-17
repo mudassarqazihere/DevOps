@@ -1,6 +1,6 @@
 #!/bin/bash
 
-read -p "Enter your score: " score
+read -rp "Enter your score: " score
 
 if [[ $score -gt 74 ]]
 then
