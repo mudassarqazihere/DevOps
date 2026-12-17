@@ -1,4 +1,4 @@
-#1/bin/bash
+#!/bin/bash
 
 while read var
 do
