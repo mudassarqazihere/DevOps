@@ -1,26 +1,26 @@
 # This is all about shell/bash scripts and practice materials.
-- [01_basic.sh](/01_basic.sh): Sample server log used for practice.
-- [02_comments.sh](/02_comments.sh): Sample server log used for practice.
-- [03_vardemo.sh](/03_vardemo.sh): Sample server log used for practice.
-- [04_constvar.sh](/04_constvar.sh): Sample server log used for practice.
-- [05_arrays.sh](/05_arrays.sh): Sample server log used for practice.
-- [06_key-value.sh](/06_key-value.sh): Sample server log used for practice.
-- [07_strings_ops.sh](/07_strings_ops.sh): Sample server log used for practice.
-- [08_user_int.sh](/08_user_int.sh): Sample server log used for practice.
-- [09_arith_ops.sh](/09_arith_ops.sh): Sample server log used for practice.
-- [10_if-else.sh](/10_if-else.sh): Sample server log used for practice.
-- [11_elif-demo.sh](/11_elif-demo.sh): Sample server log used for practice.
-- [12_case_demo.sh](/12_case_demo.sh): Sample server log used for practice.
-- [13_logical_ops.sh](/13_logical_ops.sh): Sample server log used for practice.
-- [14_ternary_ops.sh](/14_ternary_ops.sh): Sample server log used for practice.
-- [15_forloop1.sh](/15_forloop1.sh): Sample server log used for practice.
-- [16_for_with_file.sh](/16_for_with_file.sh): Sample server log used for practice.
-- [17_for_with_array.sh](/17_for_with_array.sh): Sample server log used for practice.
-- [18_while_loop.sh](/18_while_loop.sh): Sample server log used for practice.
-- [19_until_loop.sh](/19_until_loop.sh): Sample server log used for practice.
-- [20_infinite_loop.sh](/20_infinite_loop.sh): Sample server log used for practice.
-- [21_infinite_for_loop.sh](/21_infinite_for_loop.sh): Sample server log used for practice.
-- [22_while_with_file.sh](/22_while_with_file.sh): Sample server log used for practice.
-- [23_while_with_csv.sh](/23_while_with_csv.sh): Sample server log used for practice.
-- [names.txt](/names.txt): Sample server log used for practice.
-- [test.csv](/test.csv): Sample server log used for practice.
+- [01_basic.sh](01_basic.sh): Basic script to print a name on the screen.
+- [02_comments.sh](02_comments.sh): Syntax for single and multi-line comments.
+- [03_vardemo.sh](03_vardemo.sh): Declare and initialize variable to print on screen.
+- [04_constvar.sh](04_constvar.sh): Practiced constant variables with readonly.
+- [05_arrays.sh](05_arrays.sh): Script for arrays syntax.
+- [06_key-value.sh](06_key-value.sh): Script about assigning/retrieving key pair values.
+- [07_strings_ops.sh](07_strings_ops.sh): Script about string operations.
+- [08_user_int.sh](08_user_int.sh): Script about user interaction and output.
+- [09_arith_ops.sh](09_arith_ops.sh): Script about arithematic operations.
+- [10_if-else.sh](10_if-else.sh): Script about if-else syntax.
+- [11_elif-demo.sh](11_elif-demo.sh): Script about elif syntax.
+- [12_case_demo.sh](12_case_demo.sh): Script about case/choice syntax.
+- [13_logical_ops.sh](13_logical_ops.sh): Script about logical operations.
+- [14_ternary_ops.sh](14_ternary_ops.sh): Script about ternary operations and syntax.
+- [15_forloop1.sh](15_forloop1.sh): Script about for-loop syntax.
+- [16_for_with_file.sh](16_for_with_file.sh): Script for using for-loop for retreiving data from file.
+- [17_for_with_array.sh](17_for_with_array.sh): Script for using for-loop for retreiving data about file from an array.
+- [18_while_loop.sh](18_while_loop.sh): Script about while-loop syntax.
+- [19_until_loop.sh](19_until_loop.sh): Script about until loop syntax.
+- [20_infinite_loop.sh](20_infinite_loop.sh): Script about infinite loop syntax.
+- [21_infinite_for_loop.sh](21_infinite_for_loop.sh): Script for using for-loop for infinite loop.
+- [22_while_with_file.sh](22_while_with_file.sh): Script about using while-loop for retreiving data from file.
+- [23_while_with_csv.sh](23_while_with_csv.sh): Script about using while-loop for retreiving data from [test.csv](test.csv) file.
+- [names.txt](names.txt): Sample data for scripts file for test.
+- [test.csv](test.csv): Sample date to add and retrieve from script files.
