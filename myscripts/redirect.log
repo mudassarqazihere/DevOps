@@ -1,0 +1,10 @@
+PING www.google.com (142.251.155.119) 56(84) bytes of data.
+64 bytes from 142.251.155.119: icmp_seq=1 ttl=118 time=42.9 ms
+
+--- www.google.com ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 42.875/42.875/42.875/0.000 ms
+mudassar
+SUPREME
+Mon Dec 21 18:05:00 PKT 2026
+Mon Dec 21 18:55:01 PKT 2026
