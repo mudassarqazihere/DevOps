@@ -1,4 +1,4 @@
-# This is all about shell/bash scripts and practice materials.
+# This is all about shell/bash scripts each per topic.
 - [01_basic.sh](01_basic.sh): Basic script to print a name on the screen.
 - [02_comments.sh](02_comments.sh): Syntax for single and multi-line comments.
 - [03_vardemo.sh](03_vardemo.sh): Declare and initialize variable to print on screen.
@@ -22,5 +22,24 @@
 - [21_infinite_for_loop.sh](21_infinite_for_loop.sh): Script for using for-loop for infinite loop.
 - [22_while_with_file.sh](22_while_with_file.sh): Script about using while-loop for retreiving data from file.
 - [23_while_with_csv.sh](23_while_with_csv.sh): Script about using while-loop for retreiving data from [test.csv](test.csv) file.
+- [24_function_demo.sh](24_function_demo.sh): Script showing how to make and call a function.
+- [25_functions_with_arg.sh](25_functions_with_arg.sh): Script to make function with arguments.
+- [26_args.sh](26_args.sh): Script to define and access the arguments.
+- [27_shift_args.sh](27_shift_args.sh): Script where shift drops $1 and moves the other arguments down, so $ hold the remaining ones.
+- [28_break.sh](28_break.sh): Basic syntax for 'break' statement with example.
+- [29_continue.sh](29_continue.sh): Syntax and example of 'continue' statement.
+- [30_exit.sh](30_exit.sh): Make a loop in a script to check if the user add argument.
+- [31_exit_status_test.sh](31_exit_status_test.sh): Script to check the exit status of file.
+- [32_file_exist_check.sh](32_file_exist_check.sh): Script to print the exit status afer finish executing.
+- [33_file_not_exist_check.sh](33_file_not_exit_check.sh): Basic syntax to check if file exists or not. If not exist, it will create.
+- [34_dice.sh](34_dice.sh): Script to generate number between 1 and 6.
+- [35_root_user_check.sh](35_root_user_check.sh): Script to check if user is ROOT or not.
+- [36_redirect.sh](36_redirect.sh): Script to redirect the output to different file. [redirect.log](redirect.log)
+- [37_dev_null.sh](37_dev_null_.sh): Script to redirect output that keeps it off the terminal and out of any file.
+- [38_nohup_demo.sh](38_nohup_demo.sh): Script to keeps a command running after we close the terminal or log out.
+- [39_crontab_demo.sh](39_crontab_demo.sh): Automating task using crontab and redirecting to [redirect.log](redirect.log)
+- [redirect.log](redirect.log): Stores output of these two [36_redirect.sh](36_redirect.sh) [39_crontab_demo.sh](39_crontab_demo.sh) Scripts.
+- [nohup.out](nohup.out): Stores output of [38_nohup_demo.sh](38_nohup_demo.sh) Script.
+- [test33script.sh](test33script.sh): Script [33_file_not_exist_check.sh](33_file_not_exit_check.sh) made this file automatically after running successfully.
 - [names.txt](names.txt): Sample data for scripts file for test.
 - [test.csv](test.csv): Sample date to add and retrieve from script files.
