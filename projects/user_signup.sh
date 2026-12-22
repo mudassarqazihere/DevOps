@@ -21,7 +21,7 @@ echo "$USER_NAME"
 
 # In case of more than one argument, store it as account comments
 shift
-COMMENT="${@}"
+COMMENT="$*"
 # echo "$COMMENT"
 
 # Create a password
@@ -29,27 +29,23 @@ PASSWORD=$(date +%s%N)
 # echo "$PASSWORD"
 
 # Create a user
-useradd -c "$COMMENT" -m $USER_NAME
-
 # Check if the user successfully created or not
-if [[ $? -ne 0 ]]
+if ! useradd -c "$COMMENT" -m "$USER_NAME" 
 then
-	echo "The account could not be created"
+	echo "Account creation failed"
 	exit 1
 fi
 
 # Set the password for user
-echo $PASSWORD | passwd --stdin $USER_NAME
-
 # Check if the password successfully set or not
-if [[ $? -ne 0 ]]
+if ! echo "$PASSWORD" | passwd --stdin "$USER_NAME"
 then
 	echo "Password could not be set"
 	exit 1
 fi
 
 # Force password change on first login
-passwd -e $USER_NAME    # -e means expire
+passwd -e "$USER_NAME"    # -e means expire
 
 # Display the username, password, and the hostname where it is created
 echo "-------------------------"

@@ -20,7 +20,7 @@ fi
 # Create directory if not exist
 while IFS= read -r -d '' file;
 do
-	if [[ "$created_archive" -eq 0 && DRY_RUN -eq 0 ]]
+	if [[ "$CREATED_ARCHIVE" -eq 0 && DRY_RUN -eq 0 ]]
 then
 	mkdir -p "$ARCHIVE_DIR"
 	CREATED_ARCHIVE=1
