@@ -7,4 +7,4 @@ echo "Username is: $1"
 echo "Role of User is: $2"
 
 shift
-echo "Description of User: $@"
+echo "Description of User: $*"

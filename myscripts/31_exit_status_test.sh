@@ -2,7 +2,7 @@
 
 read -rp "Which website you want to check? " website
 
-ping -c 1 $website
+ping -c 1 "$website"
 
 if [[ $? -eq 0 ]]
 then
