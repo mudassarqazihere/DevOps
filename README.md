@@ -32,4 +32,4 @@ Every push and pull request runs [ShellCheck](https://www.shellcheck.net/) on th
 │   ├── disk_usage.py
 │   └── ...
 └── README.md
-'''
+```
