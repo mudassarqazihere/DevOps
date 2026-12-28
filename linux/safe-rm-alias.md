@@ -10,7 +10,7 @@ Instead of overriding rm itself, add a separate interactive alias called *rmi* (
 
 ## How to Set It Up
 
-1. *Add the alias to ~/.bashrc*:
+1. Add the alias to ~/.bashrc:
    ```bash
    echo "alias rmi='rm -ri'" >> ~/.bashrc
 2. Reload ~/.bashrc to take effect immediately:
