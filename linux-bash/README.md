@@ -1,4 +1,4 @@
-# This is all about shell/bash scripts each per topic.
+# This folder is all about Linux/Shell scripts each per topic.
 - [`01_basic.sh`](01_basic.sh): Basic script to print a name on the screen.
 - [`02_comments.sh`](02_comments.sh): Syntax for single and multi-line comments.
 - [`03_vardemo.sh`](03_vardemo.sh): Declare and initialize variable to print on screen.
@@ -43,3 +43,5 @@
 - [`test33script.sh`](test33script.sh): Script [`33_file_not_exist_check.sh`](33_file_not_exit_check.sh) made this file automatically after running successfully.
 - [`names.txt`](names.txt): Sample data for scripts file for test.
 - [`test.csv`](test.csv): Sample date to add and retrieve from script files.
+- [`commands.txt`](commands.txt): Linux commands notes and usage.
+- [`safe-rm-alias.md`](safe-rm-alias.md): Note for making the remove procedure safe and prevent deletion.
