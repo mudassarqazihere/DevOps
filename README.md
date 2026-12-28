@@ -14,6 +14,11 @@ Every push and pull request runs [ShellCheck](https://www.shellcheck.net/) on th
 
 ## Structure
 ```
+├── amazon                            # AWS projects, scripts and files
+│   ├── README.md
+│   ├── create_ec2.sh
+│   └── notes                         # Notes for configuration and setup
+│       └── create_ec2.md
 ├── linux                             # Linux notes, commands and sample logs
 │   ├── README.md
 │   ├── commands.txt
@@ -22,7 +27,7 @@ Every push and pull request runs [ShellCheck](https://www.shellcheck.net/) on th
 │   ├── 01_basic.sh
 │   ├── 02_comments.sh
 │   └── ...
-├── projects                          # Finished Bash projects
+├── projects                          # Finished projects for all stacks
 │   ├── README.md
 │   ├── archive_project.sh
 │   ├── user_signup.sh
