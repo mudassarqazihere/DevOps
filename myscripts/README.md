@@ -1,45 +1,45 @@
 # This is all about shell/bash scripts each per topic.
-- [01_basic.sh](01_basic.sh): Basic script to print a name on the screen.
-- [02_comments.sh](02_comments.sh): Syntax for single and multi-line comments.
-- [03_vardemo.sh](03_vardemo.sh): Declare and initialize variable to print on screen.
-- [04_constvar.sh](04_constvar.sh): Practiced constant variables with readonly.
-- [05_arrays.sh](05_arrays.sh): Script for arrays syntax.
-- [06_key-value.sh](06_key-value.sh): Script about assigning/retrieving key pair values.
-- [07_strings_ops.sh](07_strings_ops.sh): Script about string operations.
-- [08_user_int.sh](08_user_int.sh): Script about user interaction and output.
-- [09_arith_ops.sh](09_arith_ops.sh): Script about arithematic operations.
-- [10_if-else.sh](10_if-else.sh): Script about if-else syntax.
-- [11_elif-demo.sh](11_elif-demo.sh): Script about elif syntax.
-- [12_case_demo.sh](12_case_demo.sh): Script about case/choice syntax.
-- [13_logical_ops.sh](13_logical_ops.sh): Script about logical operations.
-- [14_ternary_ops.sh](14_ternary_ops.sh): Script about ternary operations and syntax.
-- [15_forloop1.sh](15_forloop1.sh): Script about for-loop syntax.
-- [16_for_with_file.sh](16_for_with_file.sh): Script for using for-loop for retreiving data from file.
-- [17_for_with_array.sh](17_for_with_array.sh): Script for using for-loop for retreiving data about file from an array.
-- [18_while_loop.sh](18_while_loop.sh): Script about while-loop syntax.
-- [19_until_loop.sh](19_until_loop.sh): Script about until loop syntax.
-- [20_infinite_loop.sh](20_infinite_loop.sh): Script about infinite loop syntax.
-- [21_infinite_for_loop.sh](21_infinite_for_loop.sh): Script for using for-loop for infinite loop.
-- [22_while_with_file.sh](22_while_with_file.sh): Script about using while-loop for retreiving data from file.
-- [23_while_with_csv.sh](23_while_with_csv.sh): Script about using while-loop for retreiving data from [test.csv](test.csv) file.
-- [24_function_demo.sh](24_function_demo.sh): Script showing how to make and call a function.
-- [25_functions_with_arg.sh](25_functions_with_arg.sh): Script to make function with arguments.
-- [26_args.sh](26_args.sh): Script to define and access the arguments.
-- [27_shift_args.sh](27_shift_args.sh): Script where shift drops $1 and moves the other arguments down, so $ hold the remaining ones.
-- [28_break.sh](28_break.sh): Basic syntax for 'break' statement with example.
-- [29_continue.sh](29_continue.sh): Syntax and example of 'continue' statement.
-- [30_exit.sh](30_exit.sh): Make a loop in a script to check if the user add argument.
-- [31_exit_status_test.sh](31_exit_status_test.sh): Script to check the exit status of file.
-- [32_file_exist_check.sh](32_file_exist_check.sh): Script to print the exit status afer finish executing.
-- [33_file_not_exist_check.sh](33_file_not_exit_check.sh): Basic syntax to check if file exists or not. If not exist, it will create.
-- [34_dice.sh](34_dice.sh): Script to generate number between 1 and 6.
-- [35_root_user_check.sh](35_root_user_check.sh): Script to check if user is ROOT or not.
-- [36_redirect.sh](36_redirect.sh): Script to redirect the output to different file. [redirect.log](redirect.log)
-- [37_dev_null.sh](37_dev_null_.sh): Script to redirect output that keeps it off the terminal and out of any file.
-- [38_nohup_demo.sh](38_nohup_demo.sh): Script to keeps a command running after we close the terminal or log out.
-- [39_crontab_demo.sh](39_crontab_demo.sh): Automating task using crontab and redirecting to [redirect.log](redirect.log)
-- [redirect.log](redirect.log): Stores output of these two [36_redirect.sh](36_redirect.sh) [39_crontab_demo.sh](39_crontab_demo.sh) Scripts.
-- [nohup.out](nohup.out): Stores output of [38_nohup_demo.sh](38_nohup_demo.sh) Script.
-- [test33script.sh](test33script.sh): Script [33_file_not_exist_check.sh](33_file_not_exit_check.sh) made this file automatically after running successfully.
-- [names.txt](names.txt): Sample data for scripts file for test.
-- [test.csv](test.csv): Sample date to add and retrieve from script files.
+- [`01_basic.sh`](01_basic.sh): Basic script to print a name on the screen.
+- [`02_comments.sh`](02_comments.sh): Syntax for single and multi-line comments.
+- [`03_vardemo.sh`](03_vardemo.sh): Declare and initialize variable to print on screen.
+- [`04_constvar.sh`](04_constvar.sh): Practiced constant variables with readonly.
+- [`05_arrays.sh`](05_arrays.sh): Script for arrays syntax.
+- [`06_key-value.sh`](06_key-value.sh): Script about assigning/retrieving key pair values.
+- [`07_strings_ops.sh`](07_strings_ops.sh): Script about string operations.
+- [`08_user_int.sh`](08_user_int.sh): Script about user interaction and output.
+- [`09_arith_ops.sh`](09_arith_ops.sh): Script about arithematic operations.
+- [`10_if-else.sh`](10_if-else.sh): Script about if-else syntax.
+- [`11_elif-demo.sh`](11_elif-demo.sh): Script about elif syntax.
+- [`12_case_demo.sh`](12_case_demo.sh): Script about case/choice syntax.
+- [`13_logical_ops.sh`](13_logical_ops.sh): Script about logical operations.
+- [`14_ternary_ops.sh`](14_ternary_ops.sh): Script about ternary operations and syntax.
+- [`15_forloop1.sh`](15_forloop1.sh): Script about for-loop syntax.
+- [`16_for_with_file.sh`](16_for_with_file.sh): Script for using for-loop for retreiving data from file.
+- [`17_for_with_array.sh`](17_for_with_array.sh): Script for using for-loop for retreiving data about file from an array.
+- [`18_while_loop.sh`](18_while_loop.sh): Script about while-loop syntax.
+- [`19_until_loop.sh`](19_until_loop.sh): Script about until loop syntax.
+- [`20_infinite_loop.sh`](20_infinite_loop.sh): Script about infinite loop syntax.
+- [`21_infinite_for_loop.sh`](21_infinite_for_loop.sh): Script for using for-loop for infinite loop.
+- [`22_while_with_file.sh`](22_while_with_file.sh): Script about using while-loop for retreiving data from file.
+- [`23_while_with_csv.sh`](23_while_with_csv.sh): Script about using while-loop for retreiving data from [`test.csv`](test.csv) file.
+- [`24_function_demo.sh`](24_function_demo.sh): Script showing how to make and call a function.
+- [`25_functions_with_arg.sh`](25_functions_with_arg.sh): Script to make function with arguments.
+- [`26_args.sh`](26_args.sh): Script to define and access the arguments.
+- [`27_shift_args.sh`](27_shift_args.sh): Script where shift drops $1 and moves the other arguments down, so $ hold the remaining ones.
+- [`28_break.sh`](28_break.sh): Basic syntax for 'break' statement with example.
+- [`29_continue.sh`](29_continue.sh): Syntax and example of 'continue' statement.
+- [`30_exit.sh`](30_exit.sh): Make a loop in a script to check if the user add argument.
+- [`31_exit_status_test.sh`](31_exit_status_test.sh): Script to check the exit status of file.
+- [`32_file_exist_check.sh`](32_file_exist_check.sh): Script to print the exit status afer finish executing.
+- [`33_file_not_exist_check.sh`](33_file_not_exit_check.sh): Basic syntax to check if file exists or not. If not exist, it will create.
+- [`34_dice.sh`](34_dice.sh): Script to generate number between 1 and 6.
+- [`35_root_user_check.sh`](35_root_user_check.sh): Script to check if user is ROOT or not.
+- [`36_redirect.sh`](36_redirect.sh): Script to redirect the output to different file. [`redirect.log`](redirect.log)
+- [`37_dev_null.sh`](37_dev_null_.sh): Script to redirect output that keeps it off the terminal and out of any file.
+- [`38_nohup_demo.sh`](38_nohup_demo.sh): Script to keeps a command running after we close the terminal or log out.
+- [`39_crontab_demo.sh`](39_crontab_demo.sh): Automating task using crontab and redirecting to [`redirect.log`](redirect.log)
+- [`redirect.log`](redirect.log): Stores output of these two [`36_redirect.sh`](36_redirect.sh) [`39_crontab_demo.sh`](39_crontab_demo.sh) Scripts.
+- [`nohup.out`](nohup.out): Stores output of [`38_nohup_demo.sh`](38_nohup_demo.sh) Script.
+- [`test33script.sh`](test33script.sh): Script [`33_file_not_exist_check.sh`](33_file_not_exit_check.sh) made this file automatically after running successfully.
+- [`names.txt`](names.txt): Sample data for scripts file for test.
+- [`test.csv`](test.csv): Sample date to add and retrieve from script files.
