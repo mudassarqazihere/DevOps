@@ -1,0 +1,31 @@
+name: AWS Script Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  aws-script-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for AWS keys and private keys
+        run: |
+          if grep -rEn "AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY" . --exclude-dir=.git; then
+            echo "Possible secret found"
+            exit 1
+          fi
+
+      - name: Syntax check and ShellCheck on AWS scripts
+        run: |
+          mapfile -t scripts < <(grep -rl "aws ec2" --include="*.sh" . || true)
+          if [ "${#scripts[@]}" -eq 0 ]; then
+            echo "No AWS scripts found"
+            exit 1
+          fi
+          for f in "${scripts[@]}"; do
+            echo "Checking $f"
+            bash -n "$f"
+            shellcheck --severity=error "$f"
+          done
